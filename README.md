@@ -17,7 +17,7 @@ Data-driven engineer with a machine learning background I build the models **and
 
 - **Machine learning & analytics:** Python, SQL, pandas, scikit-learn classification, regression, hyperparameter optimization (Optuna), clustering, and handling large, imbalanced datasets
 - **Data at scale:** modelled a 1.7M+ row dataset end to end; comfortable across the full workflow — cleaning, feature engineering, modelling, evaluation, and communicating results
-- **My edge — I ship what I build:** a full-stack engineering background (React/Next.js, Django/Node) means I don't hand off a notebook — I build the data platforms, dashboards, and services that make a model actually usable
+- **My edge — I ship what I build:** a full-stack engineering background (React/Next.js, Django/Node) means I don't hand off a notebook I build the data platforms, dashboards, and services that make a model actually usable
 - **Currently building:** the **Afro Heritage Consultancy** platform (Next.js 16 + Django 5) as sole engineer
 
 ---
