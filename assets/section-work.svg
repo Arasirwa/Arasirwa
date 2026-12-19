@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Selected Work">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="12" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.2  0 0 0 0.16 0" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="multiply"/>
+    </filter>
+    <filter id="ink" x="-2%" y="-10%" width="104%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="15" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <radialGradient id="age" cx="50%" cy="45%" r="80%">
+      <stop offset="55%" stop-color="#5a3d18" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5a3d18" stop-opacity="0.32"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="96" fill="#EEE1C1" filter="url(#grain)"/>
+  <circle cx="571" cy="60" r="10.3" fill="#8a5a22" opacity="0.10" filter="url(#blur6)"/>
+  <circle cx="33" cy="38" r="6.0" fill="#8a5a22" opacity="0.18" filter="url(#blur6)"/>
+  <circle cx="821" cy="56" r="9.1" fill="#8a5a22" opacity="0.16" filter="url(#blur6)"/>
+  <circle cx="189" cy="43" r="4.8" fill="#8a5a22" opacity="0.19" filter="url(#blur6)"/>
+  <circle cx="88" cy="72" r="3.8" fill="#8a5a22" opacity="0.16" filter="url(#blur6)"/>
+  <circle cx="411" cy="41" r="12.3" fill="#8a5a22" opacity="0.08" filter="url(#blur6)"/>
+  <circle cx="91" cy="80" r="8.6" fill="#8a5a22" opacity="0.09" filter="url(#blur6)"/>
+  <rect width="1200" height="96" fill="url(#age)"/>
+  
+  <g filter="url(#ink)">
+    <line x1="300" y1="30" x2="588" y2="30" stroke="#2A231B" stroke-width="1"/>
+    <path d="M592 30 L600 24 L608 30 L600 36 Z" fill="#2A231B"/>
+    <line x1="612" y1="30" x2="900" y2="30" stroke="#2A231B" stroke-width="1"/>
+    <text x="600" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#2A231B" text-anchor="middle" letter-spacing="6">II.  SELECTED WORK</text>
+  </g>
+</svg>

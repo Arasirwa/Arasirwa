@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Arasirwa William, data scientist">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.2  0 0 0 0.16 0" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="multiply"/>
+    </filter>
+    <filter id="ink" x="-2%" y="-10%" width="104%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="10" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <radialGradient id="age" cx="50%" cy="45%" r="80%">
+      <stop offset="55%" stop-color="#5a3d18" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5a3d18" stop-opacity="0.32"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" fill="#EEE1C1" filter="url(#grain)"/>
+  <circle cx="396" cy="55" r="10.2" fill="#8a5a22" opacity="0.09" filter="url(#blur6)"/>
+  <circle cx="642" cy="120" r="3.6" fill="#8a5a22" opacity="0.14" filter="url(#blur6)"/>
+  <circle cx="63" cy="140" r="3.8" fill="#8a5a22" opacity="0.09" filter="url(#blur6)"/>
+  <circle cx="512" cy="258" r="4.4" fill="#8a5a22" opacity="0.11" filter="url(#blur6)"/>
+  <circle cx="748" cy="294" r="9.3" fill="#8a5a22" opacity="0.13" filter="url(#blur6)"/>
+  <circle cx="1152" cy="24" r="12.4" fill="#8a5a22" opacity="0.11" filter="url(#blur6)"/>
+  <circle cx="187" cy="45" r="6.4" fill="#8a5a22" opacity="0.18" filter="url(#blur6)"/>
+  <rect width="1200" height="320" fill="url(#age)"/>
+  <rect x="10" y="10" width="1180" height="300" fill="none" stroke="#2A231B" stroke-width="1.8"/>
+  <rect x="16" y="16" width="1168" height="288" fill="none" stroke="#2A231B" stroke-width="0.7"/>
+  <g filter="url(#ink)">
+    <text x="64" y="74" font-family="'Courier New', Courier, monospace" font-size="15" fill="#6A5C48" letter-spacing="3">FIELD NOTES  ·  VOL. 01</text>
+    <text x="62" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="70" fill="#2A231B" >Arasirwa William</text>
+    <line x1="64" y1="186" x2="650" y2="186" stroke="#2A231B" stroke-width="1.2"/>
+    <text x="64" y="222" font-family="'Courier New', Courier, monospace" font-size="20" fill="#2A231B" letter-spacing="2">DATA SCIENTIST · MACHINE LEARNING</text>
+    <text x="64" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#6A5C48" font-style="italic">Finding the signal, then explaining it plainly.</text>
+    <g transform="translate(800,62)" stroke="#2A231B">
+      <line x1="0" y1="190" x2="330" y2="190" stroke-width="1.4"/>
+      <line x1="0" y1="190" x2="0" y2="0" stroke-width="1.4"/>
+      <g stroke-width="1"><line x1="66" y1="190" x2="66" y2="196"/><line x1="132" y1="190" x2="132" y2="196"/><line x1="198" y1="190" x2="198" y2="196"/><line x1="264" y1="190" x2="264" y2="196"/><line x1="-6" y1="152" x2="0" y2="152"/><line x1="-6" y1="114" x2="0" y2="114"/><line x1="-6" y1="76" x2="0" y2="76"/><line x1="-6" y1="38" x2="0" y2="38"/></g>
+      <g fill="none" stroke-width="1.3"><circle cx="22" cy="168" r="4"/><circle cx="40" cy="150" r="4"/><circle cx="58" cy="160" r="4"/><circle cx="78" cy="138" r="4"/><circle cx="95" cy="146" r="4"/><circle cx="112" cy="122" r="4"/><circle cx="130" cy="130" r="4"/><circle cx="148" cy="104" r="4"/><circle cx="166" cy="112" r="4"/><circle cx="184" cy="92" r="4"/><circle cx="204" cy="98" r="4"/><circle cx="222" cy="74" r="4"/><circle cx="240" cy="82" r="4"/><circle cx="258" cy="58" r="4"/><circle cx="278" cy="66" r="4"/><circle cx="298" cy="40" r="4"/></g>
+      <line x1="10" y1="172" x2="312" y2="36" stroke="#9E3424" stroke-width="2"/>
+    </g>
+    <text x="1050" y="86" font-family="'Courier New', Courier, monospace" font-size="13" fill="#9E3424" >ŷ = βx + ε</text>
+    <text x="800" y="278" font-family="'Courier New', Courier, monospace" font-size="12" fill="#6A5C48" letter-spacing="1">FIG. 1</text>
+  </g>
+</svg>

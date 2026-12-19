@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Terminal showing model results">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="31" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.2  0 0 0 0.16 0" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="multiply"/>
+    </filter>
+    <filter id="ink" x="-2%" y="-10%" width="104%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="34" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <radialGradient id="age" cx="50%" cy="45%" r="80%">
+      <stop offset="55%" stop-color="#5a3d18" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5a3d18" stop-opacity="0.32"/>
+    </radialGradient>
+  </defs>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.28"/></pattern>
+    <radialGradient id="glass" cx="50%" cy="45%" r="70%"><stop offset="0%" stop-color="#2a1a08"/><stop offset="100%" stop-color="#0d0804"/></radialGradient>
+    <radialGradient id="glare" cx="30%" cy="20%" r="60%"><stop offset="0%" stop-color="#fff" stop-opacity="0.07"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" fill="#EEE1C1" filter="url(#grain)"/>
+  <circle cx="34" cy="55" r="7.3" fill="#8a5a22" opacity="0.16" filter="url(#blur6)"/>
+  <circle cx="181" cy="55" r="5.5" fill="#8a5a22" opacity="0.17" filter="url(#blur6)"/>
+  <circle cx="191" cy="306" r="10.3" fill="#8a5a22" opacity="0.10" filter="url(#blur6)"/>
+  <circle cx="641" cy="189" r="7.5" fill="#8a5a22" opacity="0.20" filter="url(#blur6)"/>
+  <circle cx="128" cy="18" r="13.3" fill="#8a5a22" opacity="0.13" filter="url(#blur6)"/>
+  <rect width="1200" height="420" fill="url(#age)"/>
+  <!-- monitor bezel -->
+  <rect x="40" y="22" width="1120" height="376" rx="26" fill="#CDBB94" stroke="#2A231B" stroke-width="1.6"/>
+  <rect x="40" y="22" width="1120" height="376" rx="26" fill="#000" opacity="0.04" filter="url(#grain)"/>
+  <rect x="70" y="44" width="1060" height="316" rx="34" fill="url(#glass)" stroke="#3a2c18" stroke-width="4"/>
+  <g filter="url(#glow)">
+        <text xml:space="preserve" x="112" y="90" font-family="'Courier New', Courier, monospace" font-size="21" fill="#C98A1A">ARASIRWA-OS 1.0    MEMORY OK    READY.</text>
+    <text xml:space="preserve" x="112" y="140" font-family="'Courier New', Courier, monospace" font-size="21" fill="#FFC14D">&gt; run chicago_crash.train(model='random_forest')</text>
+    <text xml:space="preserve" x="112" y="165" font-family="'Courier New', Courier, monospace" font-size="21" fill="#E8A53A">    records loaded ........ 1,700,000+</text>
+    <text xml:space="preserve" x="112" y="190" font-family="'Courier New', Courier, monospace" font-size="21" fill="#E8A53A">    imbalance fix ......... SMOTE</text>
+    <text xml:space="preserve" x="112" y="215" font-family="'Courier New', Courier, monospace" font-size="21" fill="#FFE29A">    accuracy .............. 0.89</text>
+    <text xml:space="preserve" x="112" y="265" font-family="'Courier New', Courier, monospace" font-size="21" fill="#FFC14D">&gt; run athlete360.tune(model='lightgbm', search='optuna')</text>
+    <text xml:space="preserve" x="112" y="290" font-family="'Courier New', Courier, monospace" font-size="21" fill="#E8A53A">    athlete segments ...... k-means</text>
+    <text xml:space="preserve" x="112" y="315" font-family="'Courier New', Courier, monospace" font-size="21" fill="#FFE29A">    status ................ complete</text>
+    <rect x="112" y="322" width="12" height="22" fill="#FFC14D"><animate attributeName="visibility" values="visible;hidden" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="70" y="44" width="1060" height="316" rx="34" fill="url(#scan)"/>
+  <rect x="70" y="44" width="1060" height="316" rx="34" fill="url(#glare)"/>
+  <circle cx="1118" cy="379" r="5" fill="#9E3424"/>
+  <text x="80" y="384" font-family="'Courier New', Courier, monospace" font-size="12" letter-spacing="3" fill="#6A5C48">MODEL-80 DISPLAY</text>
+</svg>

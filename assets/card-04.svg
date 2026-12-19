@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Aviation Risk Analysis">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="60" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.2  0 0 0 0.16 0" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="multiply"/>
+    </filter>
+    <filter id="ink" x="-2%" y="-10%" width="104%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="63" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+    <radialGradient id="age" cx="50%" cy="45%" r="80%">
+      <stop offset="55%" stop-color="#5a3d18" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5a3d18" stop-opacity="0.32"/>
+    </radialGradient>
+  </defs>
+  <rect width="580" height="300" fill="#EEE1C1" filter="url(#grain)"/>
+  <circle cx="186" cy="172" r="5.9" fill="#8a5a22" opacity="0.18" filter="url(#blur6)"/>
+  <circle cx="272" cy="103" r="12.9" fill="#8a5a22" opacity="0.18" filter="url(#blur6)"/>
+  <circle cx="484" cy="196" r="5.0" fill="#8a5a22" opacity="0.13" filter="url(#blur6)"/>
+  <circle cx="149" cy="232" r="3.1" fill="#8a5a22" opacity="0.17" filter="url(#blur6)"/>
+  <circle cx="110" cy="96" r="9.9" fill="#8a5a22" opacity="0.16" filter="url(#blur6)"/>
+  <circle cx="297" cy="166" r="9.5" fill="#8a5a22" opacity="0.15" filter="url(#blur6)"/>
+  <circle cx="78" cy="95" r="3.2" fill="#8a5a22" opacity="0.15" filter="url(#blur6)"/>
+  <rect width="580" height="300" fill="url(#age)"/>
+  <rect x="10" y="10" width="560" height="280" fill="none" stroke="#2A231B" stroke-width="1.8"/>
+  <rect x="16" y="16" width="548" height="268" fill="none" stroke="#2A231B" stroke-width="0.7"/>
+  <g filter="url(#ink)">
+    <text x="40" y="62" font-family="'Courier New', Courier, monospace" font-size="15" fill="#6A5C48" letter-spacing="2">No. 04</text>
+    <text x="40" y="110" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#2A231B" >Aviation Risk Analysis</text>
+    <line x1="40" y1="130" x2="540" y2="130" stroke="#2A231B" stroke-width="1"/>
+    <text x="40" y="166" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2A231B" >Risk analysis of aviation data, turned into business-</text>
+    <text x="40" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#2A231B" >facing recommendations.</text>
+    <text x="40" y="254" font-family="'Courier New', Courier, monospace" font-size="15" fill="#6A5C48" >pandas · Matplotlib</text>
+    <text x="540" y="254" font-family="'Courier New', Courier, monospace" font-size="15" fill="#9E3424" text-anchor="end" letter-spacing="2">READ →</text>
+    <g transform="translate(416,40) rotate(-5 58.0 16)" opacity="0.85">
+      <rect width="116" height="32" fill="none" stroke="#9E3424" stroke-width="2"/>
+      <text x="58.0" y="22" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="15" font-weight="bold" letter-spacing="1" fill="#9E3424">ANALYSIS</text>
+    </g>
+  </g>
+</svg>
