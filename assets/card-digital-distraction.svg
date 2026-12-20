@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+  <defs>
+    <linearGradient id="g-digital-distraction" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="240" rx="18" fill="url(#g-digital-distraction)"/>
+  <circle cx="760" cy="30" r="120" fill="#FFFFFF" opacity="0.07"/>
+  <circle cx="790" cy="240" r="90" fill="#FFFFFF" opacity="0.06"/>
+  <text x="40" y="58" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" letter-spacing="2" fill="#FFFFFF" opacity="0.85">STATISTICS · CLASSIFICATION</text>
+  <text x="40" y="112" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">Digital Distraction</text>
+  <text x="40" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF">0.969</text>
+  <text x="202" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#FFFFFF" opacity="0.9">ROC AUC, early-warning model</text>
+</svg>
